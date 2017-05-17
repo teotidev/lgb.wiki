@@ -1,4 +1,17 @@
-## 0.5.1 [UNRELEASED]
+## 0.5.2 [UNRELEASED]
+
+## 0.5.1 [05-17-2017]
+
+- Fixed - Startup directly loads Template.
+- Fixed - Arp Velocity and gate normalized.
+- Fixed - Popup list for macros not calculating bounds correctly.
+- Fixed - GetStringDialog prompt layout.
+- Added - Select/Trigger mode and button for synth pitch.
+- Added - Setting > Keyboard follows trigger selection.
+- Added - Setting > Part selection follows pattern.
+- Fixed - Trigger pitch memory and selection.
+- Fixed - Left Drawer toggle error.
+- Fixed - Arp playhead not calculating pattern length correct.
 
 ## 0.5.0 [05-10-2017]
 
