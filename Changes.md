@@ -2,11 +2,7 @@
 
 ## 0.5.2 [05-18-2017]
 
-- Fixed - Global scale (tap display scale name) linked with Arp and patterns.
-- Fixed - Volume slider skin color.
-- Added - Header - screen buttons tab like (size/skin).
-- Fixed - New Project/Load Project broken.
-- Fixed - UI null pointers (reported).
+- Bugged out, DOA
 
 ## 0.5.1 [05-17-2017]
 
