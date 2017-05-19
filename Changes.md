@@ -1,4 +1,17 @@
-## 0.5.3 [UNRELEASED]
+## 0.5.4 [UNRELEASED]
+
+## 0.5.3 [05-19-2017]
+
+- Added - Add export .caustic file.
+- Added - App splash screen.
+- Fixed - PatternEdit - Mute/Solo, mute/solo state saved for each Pattern.
+- Fixed - UI not updating properly when changing step quantization during playback.
+- Fixed - Stopping a rhythm machine playing reverts sequencer triggers to channel 1.
+- Fixed - Global scale (tap display scale name) linked with Arp and patterns.
+- Fixed - Volume slider skin color.
+- Added - Header - screen buttons tab like (size/skin).
+- Fixed - New Project/Load Project broken.
+- Fixed - UI null pointers (reported).
 
 ## 0.5.2 [05-18-2017]
 
