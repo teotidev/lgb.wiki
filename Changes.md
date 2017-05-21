@@ -1,4 +1,13 @@
-## 0.5.4 [UNRELEASED]
+## 0.5.5 [UNRELEASED]
+
+## 0.5.4 [05-21-2017]
+
+- Added - Note on/off indicators on part selectors.
+- Added - Rhythm editor - mute and solo buttons.
+- Added - Arp - Base octave stepper.
+- Added - Arp - Measure follow when in unlinked pattern mode.
+- Added - Arp - Non linked patterns (one pattern config per measure)
+- Added - Load Template .ctpl file create in Guide 1.0.27+.
 
 ## 0.5.3 [05-19-2017]
 
