@@ -1,4 +1,11 @@
-## 0.5.5 [UNRELEASED]
+## 0.5.6 [UNRELEASED]
+
+## 0.5.5 [06-14-2017]
+
+- Update Key.
+- Added - UI - Part/Channel button/pad note on/off indicator.
+- Fixed - FileList Sort type null pointer.
+- Added - Arp - Color pitch sliders with arp pitch value.
 
 ## 0.5.4 [05-21-2017]
 
